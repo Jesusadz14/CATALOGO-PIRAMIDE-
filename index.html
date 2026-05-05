@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pirámide Catering & Eventos | Catálogo Oficial</title>
+    
+    <!-- Meta etiquetas para compartir en redes sociales -->
+    <meta name="description" content="Catálogo exclusivo de Producciones Pirámide. Local de 350m2, catering gourmet y decoración de eventos en Lima.">
+    <meta property="og:title" content="Pirámide Catering & Eventos | Catálogo">
+    <meta property="og:description" content="Servicios integrales para bodas, graduaciones y eventos sociales.">
+    <meta property="og:type" content="website">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        .glass { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); }
+        .card-hover { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .card-hover:hover { transform: translateY(-5px); box-shadow: 0 15px 30px rgba(0,0,0,0.1); }
+        .tab-content { display: none; }
+        .tab-content.active { display: block; animation: fadeIn 0.5s ease-out; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        
+        /* Estilo para los botones flotantes */
+        .btn-whatsapp { 
+            position: fixed; 
+            bottom: 20px; 
+            right: 20px; 
+            background-color: #25d366; 
+            color: white; 
+            padding: 15px; 
+            border-radius: 50%; 
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            z-index: 100;
+            transition: transform 0.3s;
+        }
+        .btn-whatsapp:hover { transform: scale(1.1); }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <!-- Botón de WhatsApp Flotante -->
+    <a href="https://wa.me/51993855303" target="_blank" class="btn-whatsapp" title="Contactar por WhatsApp">
+        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+
+    <!-- Header / Nav -->
+    <header class="fixed w-full z-50 glass border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 h-20 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <div class="w-10 h-10 bg-amber-600 rounded-full flex items-center justify-center text-white font-bold">P</div>
+                <div>
+                    <h1 class="text-xl font-bold tracking-tighter leading-none">PIRÁMIDE</h1>
+                    <p class="text-[10px] uppercase tracking-widest text-amber-700">Catering & Eventos</p>
+                </div>
+            </div>
+            <nav class="hidden md:flex gap-8 text-sm font-medium uppercase tracking-wider">
+                <a href="#servicios" class="hover:text-amber-600 transition">Servicios</a>
+                <a href="#catering" class="hover:text-amber-600 transition">Catering</a>
+                <a href="#decoracion" class="hover:text-amber-600 transition">Decoración</a>
+                <a href="#contacto" class="px-4 py-2 bg-amber-600 text-white rounded-sm hover:bg-amber-700 transition">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&q=80&w=2070" alt="Banquete de Bodas" class="w-full h-full object-cover brightness-50">
+        </div>
+        <div class="relative z-10 text-center text-white px-4">
+            <h2 class="text-4xl md:text-7xl font-bold mb-6">Eventos que Perduran</h2>
+            <p class="text-lg md:text-xl max-w-2xl mx-auto mb-8 font-light italic">Elegancia, sabor y exclusividad en cada detalle de su celebración.</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#catering" class="inline-block border-2 border-white px-8 py-3 text-sm uppercase tracking-widest hover:bg-white hover:text-black transition duration-300">Explorar Catálogo</a>
+                <a href="https://wa.me/51993855303" class="inline-block bg-amber-600 px-8 py-3 text-sm uppercase tracking-widest hover:bg-amber-700 transition duration-300">Solicitar Presupuesto</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resumen del Local -->
+    <section id="servicios" class="py-20 max-w-7xl mx-auto px-4">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <span class="text-amber-600 font-semibold uppercase tracking-widest text-sm">Nuestro Local</span>
+                <h3 class="text-3xl md:text-4xl font-bold mt-2 mb-6">Un Espacio Versátil de 350m²</h3>
+                <ul class="space-y-4 text-gray-600">
+                    <li class="flex items-center gap-3">
+                        <svg class="w-5 h-5 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                        Gran pista de baile con excelente iluminación.
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <svg class="w-5 h-5 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                        DJ Profesional, Maestro de Ceremonias y Equipos de Sonido.
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <svg class="w-5 h-5 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                        Seguridad integral: Vigilancia, Cámaras y Estacionamiento.
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <svg class="w-5 h-5 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                        Servicios higiénicos y amplia área de cocina.
+                    </li>
+                </ul>
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+                <div class="h-64 rounded-lg overflow-hidden shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&q=80&w=1000" alt="Decoración Pirámide" class="w-full h-full object-cover">
+                </div>
+                <div class="h-64 rounded-lg overflow-hidden mt-8 shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1470753937643-efad93c239fa?auto=format&fit=crop&q=80&w=1000" alt="Local Pirámide" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catering Interactivo -->
+    <section id="catering" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h3 class="text-4xl font-bold mb-4">Experiencia Gastronómica</h3>
+                <p class="text-gray-500 max-w-xl mx-auto">Seleccionamos los mejores ingredientes para ofrecer un servicio de catering de primer nivel.</p>
+            </div>
+
+            <!-- Tabs -->
+            <div class="flex flex-wrap justify-center gap-2 md:gap-4 mb-12">
+                <button onclick="showTab('bocaditos')" class="tab-btn active px-4 md:px-6 py-2 border-b-2 border-amber-600 text-amber-600 font-semibold text-sm md:text-base" data-tab="bocaditos">Salados</button>
+                <button onclick="showTab('dulces')" class="tab-btn px-4 md:px-6 py-2 border-b-2 border-transparent hover:border-amber-300 transition text-sm md:text-base" data-tab="dulces">Dulces</button>
+                <button onclick="showTab('brindis')" class="tab-btn px-4 md:px-6 py-2 border-b-2 border-transparent hover:border-amber-300 transition text-sm md:text-base" data-tab="brindis">Brindis</button>
+                <button onclick="showTab('ninos')" class="tab-btn px-4 md:px-6 py-2 border-b-2 border-transparent hover:border-amber-300 transition text-sm md:text-base" data-tab="ninos">Niños</button>
+            </div>
+
+            <!-- Contenidos de las Tabs (Bocaditos, Dulces, Brindis, Niños) -->
+            <div id="bocaditos" class="tab-content active">
+                <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="card-hover bg-gray-50 p-6 rounded-xl border border-gray-100 flex gap-4 items-center">
+                        <div class="text-2xl">🍗</div>
+                        <div><h4 class="font-bold">Alitas al Panco</h4><p class="text-xs text-gray-500 uppercase">Especialidad</p></div>
+                    </div>
+                    <div class="card-hover bg-gray-50 p-6 rounded-xl border border-gray-100 flex gap-4 items-center">
+                        <div class="text-2xl">🍢</div>
+                        <div><h4 class="font-bold">Brochetas Acevichadas</h4><p class="text-xs text-gray-500 uppercase">Fusión</p></div>
+                    </div>
+                    <div class="card-hover bg-gray-50 p-6 rounded-xl border border-gray-100 flex gap-4 items-center">
+                        <div class="text-2xl">🥐</div>
+                        <div><h4 class="font-bold">Pan Croissant</h4><p class="text-xs text-gray-500 uppercase">Relleno Gourmet</p></div>
+                    </div>
+                    <div class="card-hover bg-gray-50 p-6 rounded-xl border border-gray-100 flex gap-4 items-center">
+                        <div class="text-2xl">🍣</div>
+                        <div><h4 class="font-bold">Makis Variados</h4><p class="text-xs text-gray-500 uppercase">Selección Premium</p></div>
+                    </div>
+                    <div class="card-hover bg-gray-50 p-6 rounded-xl border border-gray-100 flex gap-4 items-center">
+                        <div class="text-2xl">🥟</div>
+                        <div><h4 class="font-bold">Canapés Variados</h4><p class="text-xs text-gray-500 uppercase">Clásicos</p></div>
+                    </div>
+                    <div class="card-hover bg-gray-50 p-6 rounded-xl border border-gray-100 flex gap-4 items-center">
+                        <div class="text-2xl">🥣</div>
+                        <div><h4 class="font-bold">Causa con Camarones</h4><p class="text-xs text-gray-500 uppercase">Toque de Autor</p></div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="dulces" class="tab-content">
+                <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8 text-center">
+                    <div class="p-8 bg-amber-50 rounded-2xl">
+                        <span class="text-3xl block mb-4">🧁</span>
+                        <h4 class="font-bold text-xl mb-2">Repostería Fina</h4>
+                        <p class="text-gray-600 text-sm">Confiteroles, Mini-Tres Leches, Mini-Crema Volteada, Cheesecake, Mousse de Café y Tartaletas.</p>
+                    </div>
+                    <div class="p-8 bg-amber-50 rounded-2xl border-2 border-amber-200">
+                        <span class="text-3xl block mb-4">🎂</span>
+                        <h4 class="font-bold text-xl mb-2">Torta Especial</h4>
+                        <p class="text-gray-600 text-sm">Torta real con pisos de maqueta. Masa Fondant con cobertura de leche Nestlé y chispas de chocolate.</p>
+                    </div>
+                    <div class="p-8 bg-amber-50 rounded-2xl">
+                        <span class="text-3xl block mb-4">🎁</span>
+                        <h4 class="font-bold text-xl mb-2">Cajitas Individuales</h4>
+                        <p class="text-gray-600 text-sm">Tajadas de keke de novia entregadas en cajitas personalizadas para cada invitado.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="brindis" class="tab-content">
+                <div class="bg-stone-900 text-white p-10 rounded-3xl overflow-hidden relative shadow-2xl">
+                    <div class="relative z-10 grid md:grid-cols-2 gap-10">
+                        <div>
+                            <h4 class="text-2xl font-bold mb-6 text-amber-400 border-b border-amber-400/30 pb-2">Rondas Premium</h4>
+                            <ul class="space-y-4">
+                                <li class="flex justify-between"><span>Champagne</span> <span class="text-amber-400 italic">Brindis Real</span></li>
+                                <li class="flex justify-between"><span>Daikiry (Fresa/Durazno)</span> <span class="text-amber-400 italic">Frutado</span></li>
+                                <li class="flex justify-between"><span>Pisco Sour (Maracuyá)</span> <span class="text-amber-400 italic">Nacional</span></li>
+                                <li class="flex justify-between"><span>Piña Colada / Algarrobina</span> <span class="text-amber-400 italic">Cocktail</span></li>
+                                <li class="flex justify-between"><span>Pink Lady</span> <span class="text-amber-400 italic">Especial</span></li>
+                            </ul>
+                        </div>
+                        <div class="flex items-center justify-center bg-white/5 rounded-2xl p-6">
+                            <div class="text-center">
+                                <div class="text-5xl mb-4">🥂</div>
+                                <h5 class="font-bold text-lg mb-2 text-amber-400">Servicio de Bar</h5>
+                                <p class="text-sm text-gray-400">Incluye cristalería hotelería y atención personalizada.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="ninos" class="tab-content">
+                <div class="max-w-3xl mx-auto bg-amber-100/50 border-2 border-dashed border-amber-300 p-8 rounded-3xl text-center">
+                    <h4 class="text-2xl font-bold mb-4">Combo Kids Pirámide 🎈</h4>
+                    <p class="mb-8 text-gray-600">Un menú pensado especialmente para los más pequeños de la fiesta.</p>
+                    <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+                        <div class="bg-white p-4 rounded-xl shadow-sm font-semibold">Pollo Estilo KFC</div>
+                        <div class="bg-white p-4 rounded-xl shadow-sm font-semibold">Papas Amarillas</div>
+                        <div class="bg-white p-4 rounded-xl shadow-sm font-semibold">Súper Royal</div>
+                        <div class="bg-white p-4 rounded-xl shadow-sm font-semibold">Salchipapas</div>
+                        <div class="bg-white p-4 rounded-xl shadow-sm font-semibold">Nuggets</div>
+                        <div class="bg-white p-4 rounded-xl shadow-sm font-semibold">Ronda de Jugos</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Decoración / Mobiliario -->
+    <section id="decoracion" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <h3 class="text-4xl font-bold mb-12 text-center">Mobiliario & Ambientación</h3>
+            <div class="grid md:grid-cols-2 gap-10">
+                <div class="bg-white p-8 rounded-3xl shadow-lg flex flex-col md:flex-row gap-6 items-center">
+                    <img src="https://images.unsplash.com/photo-1510076857177-7470076d4098?auto=format&fit=crop&q=80&w=400" class="w-32 h-32 rounded-full object-cover">
+                    <div>
+                        <h4 class="text-xl font-bold mb-2">Mesa de los Padres</h4>
+                        <p class="text-sm text-gray-500">Mesa individual a partir de 6 personas. Incluye centros altos, sillas de metal Cross y menaje parrillero completo.</p>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-3xl shadow-lg flex flex-col md:flex-row gap-6 items-center">
+                    <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&q=80&w=400" class="w-32 h-32 rounded-full object-cover">
+                    <div>
+                        <h4 class="text-xl font-bold mb-2">Estilo & Diseño</h4>
+                        <p class="text-sm text-gray-500">Sillas Tiffany (Doradas, Blancas o Plateadas) y mantelería fina brocada en Borlón.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Legal -->
+    <footer id="contacto" class="bg-stone-900 text-white py-16 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12 border-b border-white/10 pb-12">
+                <div class="col-span-1 lg:col-span-2">
+                    <h4 class="text-2xl font-bold mb-6 text-amber-500">Consideraciones</h4>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li>• Separación de fecha con un monto mínimo de <strong>S/. 500.00</strong>.</li>
+                        <li>• Garantía de local de <strong>S/. 300.00</strong> (reembolsable).</li>
+                        <li>• Horarios: 10am - 6pm o 3pm - 11pm.</li>
+                        <li>• El pago de APDAY no está incluido (se coordina según local).</li>
+                        <li>• La decoración se ajusta al presupuesto de cada cliente.</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4 uppercase tracking-widest text-xs text-amber-500">Local & Oficina</h4>
+                    <p class="text-gray-400">Atención Personalizada</p>
+                    <p class="text-lg">Giovanna Oré Atalaya</p>
+                    <p class="text-sm text-gray-500 mt-2">Lunes a Sábado</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4 uppercase tracking-widest text-xs text-amber-500">WhatsApp</h4>
+                    <a href="https://wa.me/51993855303" class="text-2xl font-bold text-amber-500">+51 993 855 303</a>
+                    <div class="mt-4 flex gap-4">
+                        <div class="px-3 py-1 border border-white/20 text-[10px] rounded uppercase">Seguridad</div>
+                        <div class="px-3 py-1 border border-white/20 text-[10px] rounded uppercase">Garantía</div>
+                    </div>
+                </div>
+            </div>
+            <p class="text-center text-gray-600 text-xs uppercase tracking-widest">Producciones Pirámide &copy; 2024</p>
+        </div>
+    </footer>
+
+    <script>
+        function showTab(tabId) {
+            document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+            document.querySelectorAll('.tab-btn').forEach(b => {
+                b.classList.remove('active', 'border-amber-600', 'text-amber-600');
+                b.classList.add('border-transparent');
+            });
+            document.getElementById(tabId).classList.add('active');
+            const activeBtn = document.querySelector(`[data-tab="${tabId}"]`);
+            activeBtn.classList.add('active', 'border-amber-600', 'text-amber-600');
+            activeBtn.classList.remove('border-transparent');
+        }
+    </script>
+</body>
+</html>
